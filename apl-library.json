@@ -1,0 +1,20 @@
+{
+  "name": "aavsoquery",
+  "package": "aavsoquery",
+  "version": "1.0.0",
+  "title": "مكتبة aavsoquery — مكتبة aavsoquery للغة APL للغة APL",
+  "description": "مكتبة aavsoquery للغة APL. كلمات عربية للغة APL تلف حزمة aavsoquery.",
+  "entry": "aavsoquery_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aavsoquery"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aavsoquery"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aavsoquery"
+}
